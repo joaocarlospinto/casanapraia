@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casa Mare | Tropical Earthy Beach House</title>
+    <!-- Modern Typography: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Material Icons for UI -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="light">
+    <!-- Header Navigation -->
+    <header class="header blur-background">
+        <button class="icon-button" aria-label="Menu">
+            <span class="material-symbols-outlined">menu</span>
+        </button>
+        <h1 class="logo">Casa Mare</h1>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero shadow-large">
+            <!-- Background Image Area (Using attached image #1: pool.jpg) -->
+            <div class="hero-bg" style="background-image: url('../images/pool.jpg');"></div>
+            <div class="hero-content slide-up-anim">
+                <span class="badge glass-badge">Tropical Escape</span>
+                <h2 class="hero-title">Your Private Ocean Oasis</h2>
+                <p class="hero-subtitle">Experience the ultimate beachfront sanctuary where luxury meets the rhythmic soul of the sea.</p>
+                <div class="hero-actions">
+                    <button class="primary-button hover-lift">Explore the Villa</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats / Features Quick Bar -->
+        <section class="quick-stats float-up">
+            <div class="stat-card glass-card hover-scale">
+                <span class="material-symbols-outlined stat-icon">king_bed</span>
+                <span class="stat-label">1 Bed</span>
+            </div>
+            <div class="stat-card glass-card hover-scale">
+                <span class="material-symbols-outlined stat-icon">pool</span>
+                <span class="stat-label">Private Pool</span>
+            </div>
+            <div class="stat-card glass-card hover-scale">
+                <span class="material-symbols-outlined stat-icon">beach_access</span>
+                <span class="stat-label">Beachfront</span>
+            </div>
+        </section>
+
+        <!-- The House Section -->
+        <section class="section-container reveal-on-scroll">
+            <div class="section-header">
+                <div class="section-title-wrapper">
+                    <h3 class="section-title">The House</h3>
+                    <div class="title-underline fade-in"></div>
+                </div>
+                <a class="arrow-link" href="#">View Details <span class="material-symbols-outlined">arrow_forward</span></a>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Large Image (Using attached image #3: living-room.jpg) -->
+                <div class="gallery-item large-item hover-lift">
+                    <div class="image-wrapper">
+                        <img src="../images/living-room.jpg" alt="Open-plan living area with hammock" class="img-zoom">
+                    </div>
+                    <div class="gallery-overlay">
+                        <h4 class="overlay-title">Open-Plan Living</h4>
+                        <p class="overlay-subtitle">Natural wooden accents & panoramic views</p>
+                    </div>
+                </div>
+
+                <!-- Smaller Images -->
+                <div class="gallery-item split-item hover-lift">
+                    <div class="image-wrapper">
+                         <img src="../images/exterior.jpg" alt="Hammock lounge area" class="img-zoom">
+                    </div>
+                </div>
+                <div class="gallery-item split-item hover-lift">
+                    <div class="image-wrapper">
+                        <img src="../images/pool.jpg" alt="Outdoor dining terrace" class="img-zoom">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- The Bedroom Section -->
+        <section class="section-container bg-tint reveal-on-scroll">
+            <div class="section-header vertical-header">
+                <h3 class="section-title">The Bedroom</h3>
+                <p class="section-subtitle">Breathe in the salt air from your pillow.</p>
+            </div>
+
+            <div class="horizontal-scroll hide-scrollbar">
+                <!-- Bedroom Card 1 (Using attached image #2: bedroom.jpg) -->
+                <div class="card bedroom-card hover-lift">
+                    <div class="card-image-wrapper">
+                        <img src="../images/bedroom1.jpg" alt="Primary bedroom with ocean view" class="img-zoom">
+                        <span class="card-badge glass-badge">Primary Suite</span>
+                    </div>
+                    <div class="card-info">
+                        <h4 class="card-title">Sunrise Sanctuary</h4>
+                        <p class="card-description">Terracotta tile floors, king-sized organic linens, and a private balcony overlooking the reef.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location Section -->
+        <section class="section-container reveal-on-scroll">
+            <h3 class="section-title mb-medium">Location</h3>
+            <div class="location-card hover-scale">
+                <div class="location-map">
+                    <img src="../images/exterior.jpg" alt="Tropical beach map location" class="img-zoom">
+                </div>
+                <div class="location-info glass-card">
+                    <div class="location-details">
+                        <div class="icon-circle">
+                            <span class="material-symbols-outlined">location_on</span>
+                        </div>
+                        <div>
+                            <p class="location-label">Address</p>
+                            <p class="location-address">Meia Praia, Itapema - SC, Brasil</p>
+                        </div>
+                    </div>
+                    <a href="https://www.google.com/maps/place/Meia+Praia,+Itapema+-+SC,+88220-000,+Brasil/@-27.1073205,-48.6524095,14z/data=!3m1!4b1!4m15!1m8!3m7!1s0x94d89f89d28bddff:0x239a29cc33564455!2sPorto+Belo+-+SC,+Brasil!3b1!8m2!3d-27.1575058!4d-48.5757083!16s%2Fm%2F09rw013!3m5!1s0x94d8b1b936401dfd:0xcf5e7c4aebb1b7d9!8m2!3d-27.1073645!4d-48.6134405!16s%2Fg%2F11f00d0w3y?entry=ttu&g_ep=EgoyMDI2MDMxMS4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="primary-button small-button icon-only" aria-label="Get Directions" style="display: flex; align-items: center; justify-content: center; text-decoration: none;">
+                        <span class="material-symbols-outlined">directions</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Space for fixed widget -->
+    <div class="spacer-bottom"></div>
+
+    <!-- Sticky Booking Widget -->
+    <div class="booking-widget-container slide-up-delayed">
+        <div class="booking-widget glass-card shadow-large">
+            <div class="booking-details">
+                <div class="date-selector border-right">
+                    <span class="selector-label">Check-In</span>
+                    <div class="selector-value">
+                        <span class="material-symbols-outlined icon-small">calendar_today</span>
+                        <span class="value-text">12 Oct</span>
+                    </div>
+                </div>
+                <div class="date-selector ml-small">
+                    <span class="selector-label">Check-Out</span>
+                    <div class="selector-value">
+                        <span class="material-symbols-outlined icon-small">calendar_month</span>
+                        <span class="value-text">19 Oct</span>
+                    </div>
+                </div>
+                <div class="price-display">
+                    <span class="price-amount">$850<span class="price-suffix">/night</span></span>
+                </div>
+            </div>
+            <button class="primary-button full-width large-button hover-lift">
+                Check Availability 
+                <span class="material-symbols-outlined">chevron_right</span>
+            </button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

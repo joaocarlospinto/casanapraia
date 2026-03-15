@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Casa Mare | Premium Beachfront Sanctuary</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec6d13",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221810",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased overflow-x-hidden">
+<!-- Header Navigation -->
+<header class="sticky top-0 z-50 flex items-center bg-background-light/80 backdrop-blur-md dark:bg-background-dark/80 p-4 justify-between border-b border-primary/10">
+<div class="flex size-10 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined text-primary">menu</span>
+</div>
+<h1 class="text-primary text-xl font-extrabold tracking-tight uppercase">Casa Mare</h1>
+<div class="flex size-10 items-center justify-end">
+<button class="flex items-center justify-center rounded-full bg-primary/10 p-2">
+<span class="material-symbols-outlined text-primary">person</span>
+</button>
+</div>
+</header>
+<main class="pb-32">
+<!-- Hero Section -->
+<section class="relative h-[85vh] w-full overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Infinity pool overlooking turquoise ocean and beach" style='background-image: linear-gradient(to bottom, rgba(0,0,0,0.2), rgba(34,24,16,0.8)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDxBOBjWWT1JcSoRqHH28BGvMHBB4U0IFAM5mdZx_kvKibYC-lZt3Ct404maZw4MViJ8Nvr3-C2pLzy9zSfaGt1Ay7p8Ol6ko3eMhVxHfrdyuF5O7IlQQd0BFXGkCBhBLlo7p3575FFwgPHLX64oRHdESJrO_AB7uD5nuwYWPPwLf_nWYSccFQkEyqFrQ2gMJawEIXucwzjIxag9dRfccoRLJ9sOTUzsgvwFC2UefJkw_CF3U5tlsUNIK8eRGZxFbHeQ8zO48ej1XVK");'></div>
+<div class="relative h-full flex flex-col justify-end p-6 pb-20 gap-4">
+<div class="space-y-2">
+<span class="inline-block px-3 py-1 bg-primary/20 backdrop-blur-md text-primary text-xs font-bold tracking-widest uppercase rounded-full border border-primary/30">Tropical Escape</span>
+<h2 class="text-white text-5xl font-extrabold leading-tight">Your Private Ocean Oasis</h2>
+<p class="text-slate-200 text-lg max-w-md font-light">Experience the ultimate beachfront sanctuary where luxury meets the rhythmic soul of the Pacific.</p>
+</div>
+<div class="flex gap-3">
+<button class="flex-1 bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/20 transition-all">Explore the Villa</button>
+</div>
+</div>
+</section>
+<!-- Stats/Features -->
+<section class="grid grid-cols-3 gap-4 px-6 -mt-8 relative z-10">
+<div class="bg-white dark:bg-background-dark p-4 rounded-xl shadow-xl flex flex-col items-center border border-primary/5">
+<span class="material-symbols-outlined text-primary mb-1">king_bed</span>
+<span class="text-xs font-bold text-slate-400 uppercase tracking-tighter">4 Beds</span>
+</div>
+<div class="bg-white dark:bg-background-dark p-4 rounded-xl shadow-xl flex flex-col items-center border border-primary/5">
+<span class="material-symbols-outlined text-primary mb-1">pool</span>
+<span class="text-xs font-bold text-slate-400 uppercase tracking-tighter">Private Pool</span>
+</div>
+<div class="bg-white dark:bg-background-dark p-4 rounded-xl shadow-xl flex flex-col items-center border border-primary/5">
+<span class="material-symbols-outlined text-primary mb-1">beach_access</span>
+<span class="text-xs font-bold text-slate-400 uppercase tracking-tighter">Beachfront</span>
+</div>
+</section>
+<!-- The House Section -->
+<section class="mt-12 px-6">
+<div class="flex items-end justify-between mb-6">
+<div>
+<h3 class="text-3xl font-extrabold text-slate-900 dark:text-slate-100">The House</h3>
+<div class="h-1 w-12 bg-primary mt-2 rounded-full"></div>
+</div>
+<a class="text-primary font-bold text-sm flex items-center gap-1" href="#">View Details <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+<div class="space-y-6">
+<div class="group relative overflow-hidden rounded-2xl aspect-[16/10]">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Open-plan living area with wooden ceiling and hammocks" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8ln3trLiRwPUkMoevITUhnhbayhFSirDhyIG2cZS896NBL9iSwiBCzI6A_GnF7zoBtIMKAG3XFAG4cR2BU87V7Sit3jgp_8v-fCefYwcCZ6DAO-xcIXjOhKTzxERMyLtTg-QogjfdqQXqkcqw0azyFdMLeCDnXfLboICvXbG5QhbbJ0Zu0agnDap0RdBijZ_WI8TSNFjgyf4ydF57Vn_ps3WfEr-sek_i6jYamBfhodmTvGXH7LYq7N9k8oICwhgdeoDHgiBhzy1R"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex flex-col justify-end p-6">
+<h4 class="text-white text-xl font-bold">Open-Plan Living</h4>
+<p class="text-white/80 text-sm">Natural wooden accents &amp; panoramic views</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="aspect-square rounded-2xl overflow-hidden relative">
+<img class="w-full h-full object-cover" data-alt="Hammock lounge area with rustic decor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBm98aEgae7Pus35G8dzaL-N3kaFx9wLJwshly1r2nn2j8WkzQQ8XkfSKh6pM6eGUkWvEGBbPVEUOb-4XGSRBPGooMeEbC0OPHJKJXt9lzO4Je3b670Djzd1V3Inh9PldKHtyK7dyCuI3Q6ygH0DAx8TlzWHgVcXgoG7BpE5NHbyeRYlIn3B1AZXUfgRFwyej-z0o-hougKWg_kutf2lDDdF0QWDhyAq3fFh-HYzDmr-jzJCBS7ygDLA2c9nzKvF_iD_Bww-S3PSAe6"/>
+<div class="absolute inset-0 bg-black/20"></div>
+</div>
+<div class="aspect-square rounded-2xl overflow-hidden relative">
+<img class="w-full h-full object-cover" data-alt="Outdoor dining terrace with wooden furniture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzFKJReZm2XpphqG8Krrc4ofOiTFREANheO9UgisbB1QHyIe0b3BeJnhhrYxylZEoavmVQVXUnfu-a9IgpHNFjwuXKnWg6YT-khArk5zSiXcFn0GgpFzErhSEZW4bRaIEWQReS_Af__l_DPaDuXYOzpt6HLDxtxIjS1m9dw2uYlHLmpZz_ZOrabcEFIQyAx8rKdzXOJNVtafRIASzq_aoIWMLSSNqvFcrrqMiJsa6ni2_-HlFh3Qv3z0-zaG3XmYjk-Jt2MRKA_JcW"/>
+<div class="absolute inset-0 bg-black/20"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- The Bedrooms Section -->
+<section class="mt-16 bg-primary/5 py-12">
+<div class="px-6 mb-8">
+<h3 class="text-3xl font-extrabold text-slate-900 dark:text-slate-100">The Bedrooms</h3>
+<p class="text-slate-500 dark:text-slate-400 mt-2 font-light">Breathe in the salt air from your pillow.</p>
+</div>
+<div class="flex overflow-x-auto gap-6 px-6 hide-scrollbar">
+<div class="min-w-[85%] shrink-0 space-y-4">
+<div class="rounded-3xl overflow-hidden aspect-[4/5] relative">
+<img class="w-full h-full object-cover" data-alt="Master bedroom with terracotta floors and ocean view" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCO7IMlMZwIRsknNX2Ui2VQ_Qk4xzGDg2ph9-o-Vp-okQo4IWFt90a7Lhiao48y9RAcS0PyZg7lQBbAV33FH2aZDyS5e5XzSabwpRvB_W7nnNvmDxjgF7nCjhfZ-Kx84o1tx7E7UyV37IiYCslsM1pzVUxlBLYbo9lIGryyfzInp_R-4Dle1SsrNJ9i-qVUaH_EduPZors6idRvTbrs6e2iha7eZy_r8E-5Qt01MwP_MmuzZxueZOBrYywEc9b0EkgH11qohzSXrUjM"/>
+<div class="absolute top-4 right-4 bg-white/90 backdrop-blur rounded-full px-4 py-1 text-primary text-xs font-bold">Primary Suite</div>
+</div>
+<div>
+<h4 class="font-bold text-lg">Sunrise Sanctuary</h4>
+<p class="text-sm text-slate-500 line-clamp-2">Terracotta tile floors, king-sized organic linens, and a private balcony overlooking the reef.</p>
+</div>
+</div>
+<div class="min-w-[85%] shrink-0 space-y-4">
+<div class="rounded-3xl overflow-hidden aspect-[4/5] relative">
+<img class="w-full h-full object-cover" data-alt="Airy guest room with white linen and wooden shutters" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIUNgrJvYUsFjcr5TWsB0xexTPwMpqa9Sgi8L_oK5nQGcs9LEl6DqQqJ6Oyt7ANNBdf1KLm7IxVtqyujbQwF4SrZgrLeRy6NyMbAH1Vmr5DhGjTG2XkxanGijOE_TAvrLWiblTEuWch1Hqam8nF8kdxTt9-poZuWkClIVUyYqJ4qA1PRgM1co-gKtxWmuOE4x2ycT_09wB6OuplbaOQIEVXhOSofl-kbb6RbvMdMA6xNCmMr1ha7ERuS7FpPYXMCFqMEXC6ePlGj3p"/>
+<div class="absolute top-4 right-4 bg-white/90 backdrop-blur rounded-full px-4 py-1 text-primary text-xs font-bold">Guest Wing</div>
+</div>
+<div>
+<h4 class="font-bold text-lg">Driftwood Cabin</h4>
+<p class="text-sm text-slate-500 line-clamp-2">Minimalist design with artisanal wood furniture and direct beach access.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Location Section -->
+<section class="mt-16 px-6">
+<h3 class="text-2xl font-extrabold mb-6">Location</h3>
+<div class="rounded-3xl overflow-hidden h-64 relative">
+<img class="w-full h-full object-cover" data-alt="Aerial view of tropical beach and coastline" data-location="Playa Del Carmen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVfqK0BSP6zwn2JWEmctUHSLd40s8ZeyPjsfC99pniTKheML-Tu1fa9viDQONxWLEUO2vOEbepHAo3JlmdtxTy6rQ89UIoxgHgGKKPyV56ANe9MMSS9TrSyQylA1MUTQtWfPL_nf3csKJkT7xu0Id1le2Q_bmC8IDV194Gyojs_BxjbCZJOC5T3_EGZvCaYfO8VgyoMtQRr7OV-ACxcGhMc8UYRi78-9GAZbhRRJFoxGKvsjXQ4YLdvHfokmCL3waPaokaHeYti_43"/>
+<div class="absolute inset-0 bg-primary/10"></div>
+<div class="absolute bottom-4 left-4 right-4 bg-white dark:bg-background-dark p-4 rounded-2xl flex items-center justify-between shadow-lg">
+<div class="flex items-center gap-3">
+<div class="p-2 bg-primary/10 rounded-full">
+<span class="material-symbols-outlined text-primary">location_on</span>
+</div>
+<div>
+<p class="text-xs text-slate-400 font-bold uppercase tracking-tight">Address</p>
+<p class="text-sm font-semibold">Bahia de Sueños, Mexico</p>
+</div>
+</div>
+<button class="bg-primary text-white p-2 rounded-xl">
+<span class="material-symbols-outlined">directions</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Sticky Booking Widget -->
+<div class="fixed bottom-0 left-0 right-0 z-50 p-4 bg-gradient-to-t from-background-light dark:from-background-dark via-background-light/95 dark:via-background-dark/95 to-transparent">
+<div class="bg-white dark:bg-background-dark rounded-2xl p-4 shadow-2xl border border-primary/10 space-y-4">
+<div class="flex items-center justify-between gap-2">
+<div class="flex-1 flex flex-col border-r border-slate-100 dark:border-slate-800 pr-2">
+<span class="text-[10px] font-bold text-slate-400 uppercase tracking-tighter">Check-In</span>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-primary">calendar_today</span>
+<span class="text-sm font-bold">12 Oct</span>
+</div>
+</div>
+<div class="flex-1 flex flex-col pl-2">
+<span class="text-[10px] font-bold text-slate-400 uppercase tracking-tighter">Check-Out</span>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-primary">calendar_month</span>
+<span class="text-sm font-bold">19 Oct</span>
+</div>
+</div>
+<div class="flex flex-col items-end pl-4">
+<span class="text-xs font-bold text-primary">$850<span class="text-slate-400 font-normal">/night</span></span>
+</div>
+</div>
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-extrabold py-4 rounded-xl shadow-lg shadow-primary/30 flex items-center justify-center gap-2">
+                Check Availability
+                <span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Bottom Nav Bar for App Experience -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white/80 dark:bg-background-dark/80 backdrop-blur-xl border-t border-slate-100 dark:border-slate-800 hidden">
+<!-- Kept as template component reference but the booking widget takes priority -->
+</nav>
+</body></html>
